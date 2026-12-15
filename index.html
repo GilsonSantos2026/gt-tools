@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GT Tools | Ferramentas de usinagem</title>
+  <meta name="description" content="Catálogo GT Tools: fresas de topo, fresas esféricas e ferramentas de usinagem. Monte seu pedido e envie pelo WhatsApp.">
+  <meta name="theme-color" content="#142539">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha envelope">
+      <a class="marca" href="./">
+        <img src="assets/img/logo-emblema.png" alt="" width="48" height="48">
+        <span>
+          <strong>GT <em>TOOLS</em></strong>
+          <small>Ferramentas de usinagem</small>
+        </span>
+      </a>
+      <form class="busca" role="search">
+        <label class="so-leitor" for="busca">Buscar produtos</label>
+        <input id="busca" type="search" placeholder="Buscar por nome, código ou medida (6mm)" autocomplete="off" enterkeyhint="search">
+      </form>
+      <button id="abrir-carrinho" class="botao-carrinho" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 4h2.5l2.3 11h10.4l2.3-8H6.2M9.5 20a1 1 0 1 0 .01 0M17 20a1 1 0 1 0 .01 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="so-leitor">Abrir carrinho, itens:</span>
+        <span id="contador">0</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="categorias envelope" id="categorias" aria-label="Categorias"></nav>
+
+  <main class="envelope">
+    <p class="resumo" id="resumo" aria-live="polite"></p>
+    <ul class="grade" id="grade"></ul>
+    <div class="vazio" id="vazio" hidden>
+      <p>Nenhuma ferramenta encontrada.</p>
+      <button type="button" class="botao secundario" id="limpar-busca">Limpar busca e filtros</button>
+    </div>
+    <noscript><p>Ative o JavaScript para ver o catálogo.</p></noscript>
+  </main>
+
+  <footer class="rodape">
+    <div class="envelope">
+      <p><strong>GT Tools</strong> · Ferramentas de usinagem</p>
+      <p>Preços e disponibilidade são confirmados no atendimento.</p>
+    </div>
+  </footer>
+
+  <dialog id="detalhe" class="modal" aria-labelledby="det-nome">
+    <button type="button" class="fechar" data-fechar aria-label="Fechar">×</button>
+    <div class="detalhe">
+      <a id="det-link" class="det-foto" target="_blank" rel="noopener" title="Abrir foto em tamanho real">
+        <img id="det-img" alt="">
+      </a>
+      <div class="det-info">
+        <p class="fabricante" id="det-fabricante"></p>
+        <h2 id="det-nome"></h2>
+        <p class="sku" id="det-sku"></p>
+        <p class="preco" id="det-preco"></p>
+        <p class="estoque" id="det-estoque"></p>
+        <p id="det-descricao"></p>
+        <p class="observacao" id="det-obs"></p>
+        <dl class="ficha" id="det-specs"></dl>
+        <div class="comprar">
+          <div class="quantidade">
+            <button type="button" id="det-menos" aria-label="Diminuir quantidade">−</button>
+            <input id="det-qtd" type="number" min="1" value="1" inputmode="numeric" aria-label="Quantidade">
+            <button type="button" id="det-mais" aria-label="Aumentar quantidade">+</button>
+          </div>
+          <button type="button" class="botao" id="det-adicionar">Adicionar ao carrinho</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="carrinho" class="gaveta" aria-labelledby="car-titulo">
+    <div class="gaveta-topo">
+      <h2 id="car-titulo">Seu pedido</h2>
+      <button type="button" class="fechar" data-fechar aria-label="Fechar">×</button>
+    </div>
+    <div class="gaveta-corpo">
+      <p class="vazio" id="car-vazio">Seu carrinho está vazio.</p>
+      <ul class="itens" id="car-itens"></ul>
+      <div id="car-fechamento">
+        <dl class="totais" id="car-totais"></dl>
+        <label class="campo">Seu nome
+          <input id="cliente" type="text" autocomplete="name" maxlength="80">
+        </label>
+        <label class="campo">Observações (opcional)
+          <textarea id="observacoes" rows="2" maxlength="500"></textarea>
+        </label>
+        <p class="mensagem" id="car-mensagem" role="status"></p>
+        <button type="button" class="botao largo" id="enviar">Enviar pedido pelo WhatsApp</button>
+        <div class="dupla">
+          <button type="button" class="botao secundario" id="copiar">Copiar pedido</button>
+          <button type="button" class="botao secundario" id="imprimir">Salvar PDF / imprimir</button>
+        </div>
+        <button type="button" class="link" id="esvaziar">Esvaziar carrinho</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="aviso" id="aviso" role="status"></div>
+  <div id="impressao"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/produtos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

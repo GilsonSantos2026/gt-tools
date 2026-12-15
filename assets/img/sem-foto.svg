@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#eceef2"/>
+  <g fill="none" stroke="#485365" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M175 70h50v130h-50z"/>
+    <path d="M175 200v90l25 22 25-22v-90"/>
+    <path d="M175 228l50-26M175 262l50-26M178 293l47-23"/>
+  </g>
+  <text x="200" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#485365">Foto em breve</text>
+</svg>
