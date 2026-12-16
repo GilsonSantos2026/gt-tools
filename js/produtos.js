@@ -8,7 +8,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC010E025-3C03 IC300",
   "diametro": 1,
-  "preco": null,
+  "preco": 195.0,
   "estoque": 3,
   "chips": [
    "Ø1 mm",
@@ -48,7 +48,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E3 02-08C02E32 IC08",
   "diametro": 2,
-  "preco": null,
+  "preco": 195.0,
   "estoque": 2,
   "chips": [
    "Ø2 mm",
@@ -88,7 +88,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH0300MR009A KC633M",
   "diametro": 3,
-  "preco": null,
+  "preco": 193.0,
   "estoque": 3,
   "chips": [
    "Ø3 mm",
@@ -128,7 +128,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E3 03-12C03E38 IC08",
   "diametro": 3,
-  "preco": null,
+  "preco": 193.0,
   "estoque": 1,
   "chips": [
    "Ø3 mm",
@@ -168,7 +168,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECC030E10-3C03 IC300",
   "diametro": 3,
-  "preco": null,
+  "preco": 193.0,
   "estoque": 1,
   "chips": [
    "Ø3 mm",
@@ -208,7 +208,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "UCDE0400A5ASA",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -248,7 +248,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH0400MR012A KC633M",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 3,
   "chips": [
    "Ø4 mm",
@@ -288,7 +288,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC040A12 - 2C04",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 2,
   "chips": [
    "Ø4 mm",
@@ -328,7 +328,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E3 04-12C04E50 IC08",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -368,7 +368,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA040B12-2C06 IC08",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -408,7 +408,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH0500MR014A KC633M",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 3,
   "chips": [
    "Ø5 mm",
@@ -448,7 +448,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "UCDE0500A5ASA",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 2,
   "chips": [
    "Ø5 mm",
@@ -488,7 +488,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "ABDE0500A3AS",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 1,
   "chips": [
    "Ø5 mm",
@@ -528,7 +528,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC050A14-2C05 IC08",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 1,
   "chips": [
    "Ø5 mm",
@@ -568,7 +568,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA050B14-2C06 IC08",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 1,
   "chips": [
    "Ø5 mm",
@@ -608,7 +608,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E3 05-14C05E50 IC08",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 1,
   "chips": [
    "Ø5 mm",
@@ -648,7 +648,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "UCDE0600A5ASA",
   "diametro": 6,
-  "preco": null,
+  "preco": 223.0,
   "estoque": 1,
   "chips": [
    "Ø6 mm",
@@ -688,7 +688,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH0600MR016A KC633M",
   "diametro": 6,
-  "preco": null,
+  "preco": 223.0,
   "estoque": 1,
   "chips": [
    "Ø6 mm",
@@ -728,7 +728,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA-B-3 06-16C06-57 IC08",
   "diametro": 6,
-  "preco": null,
+  "preco": 223.0,
   "estoque": 1,
   "chips": [
    "Ø6 mm",
@@ -772,7 +772,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA-B-3 04-12C06-57 IC08",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -816,7 +816,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-B3 08-19C08E63 IC08",
   "diametro": 8,
-  "preco": null,
+  "preco": 317.0,
   "estoque": 2,
   "chips": [
    "Ø8 mm",
@@ -856,7 +856,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA080B20-2C08 IC08",
   "diametro": 8,
-  "preco": null,
+  "preco": 317.0,
   "estoque": 2,
   "chips": [
    "Ø8 mm",
@@ -896,7 +896,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH0800DK009A KC633M",
   "diametro": 8,
-  "preco": null,
+  "preco": 317.0,
   "estoque": 1,
   "chips": [
    "Ø8 mm",
@@ -936,7 +936,7 @@ window.GT_CATALOGO = [
   "fabricante": "YG",
   "ref": "GB570080",
   "diametro": 8,
-  "preco": null,
+  "preco": 317.0,
   "estoque": 1,
   "chips": [
    "Ø8 mm",
@@ -976,7 +976,7 @@ window.GT_CATALOGO = [
   "fabricante": "YG",
   "ref": "G8A2080 \"BLUE\"",
   "diametro": 8,
-  "preco": null,
+  "preco": 317.0,
   "estoque": 1,
   "chips": [
    "Ø8 mm",
@@ -1016,7 +1016,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH1000DK011A KC633M",
   "diametro": 10,
-  "preco": null,
+  "preco": 419.0,
   "estoque": 2,
   "chips": [
    "Ø10 mm",
@@ -1056,7 +1056,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "ABDF1000A2AS K600",
   "diametro": 10,
-  "preco": null,
+  "preco": 419.0,
   "estoque": 1,
   "chips": [
    "Ø10 mm",
@@ -1096,7 +1096,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-B3 10-22C10E72 IC08",
   "diametro": 10,
-  "preco": null,
+  "preco": 419.0,
   "estoque": 1,
   "chips": [
    "Ø10 mm",
@@ -1136,7 +1136,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-A2 12-22C12E70 IC900",
   "diametro": 12,
-  "preco": null,
+  "preco": 576.0,
   "estoque": 4,
   "chips": [
    "Ø12 mm",
@@ -1176,7 +1176,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA120B25-2C12 IC08",
   "diametro": 12,
-  "preco": null,
+  "preco": 576.0,
   "estoque": 1,
   "chips": [
    "Ø12 mm",
@@ -1216,7 +1216,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "ABDE1200A3AS K600",
   "diametro": 12,
-  "preco": null,
+  "preco": 576.0,
   "estoque": 1,
   "chips": [
    "Ø12 mm",
@@ -1256,7 +1256,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "UCDE1200A5ASA KCPM15",
   "diametro": 12,
-  "preco": null,
+  "preco": 576.0,
   "estoque": 1,
   "chips": [
    "Ø12 mm",
@@ -1296,7 +1296,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "ABDE1600A3AS K600",
   "diametro": 16,
-  "preco": null,
+  "preco": 992.0,
   "estoque": 2,
   "chips": [
    "Ø16 mm",
@@ -1336,7 +1336,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH1600DL026A KC633M",
   "diametro": 16,
-  "preco": null,
+  "preco": 992.0,
   "estoque": 2,
   "chips": [
    "Ø16 mm",
@@ -1376,7 +1376,7 @@ window.GT_CATALOGO = [
   "fabricante": "VR Tools",
   "ref": "FGR 16X25X16X75L",
   "diametro": 16,
-  "preco": null,
+  "preco": 992.0,
   "estoque": 1,
   "chips": [
    "Ø16 mm",
@@ -1416,7 +1416,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA-B-3 16-32C16-92 IC08",
   "diametro": 16,
-  "preco": null,
+  "preco": 992.0,
   "estoque": 1,
   "chips": [
    "Ø16 mm",
@@ -1456,7 +1456,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-A2 16-25C16E75 IC900",
   "diametro": 16,
-  "preco": null,
+  "preco": 992.0,
   "estoque": 1,
   "chips": [
    "Ø16 mm",
@@ -1496,7 +1496,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-B3 14-26C14E75",
   "diametro": 14,
-  "preco": null,
+  "preco": 515.0,
   "estoque": 1,
   "chips": [
    "Ø14 mm",
@@ -1540,7 +1540,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "2CH2000DL032A KC633M",
   "diametro": 20,
-  "preco": null,
+  "preco": 1398.0,
   "estoque": 1,
   "chips": [
    "Ø20 mm",
@@ -1580,7 +1580,7 @@ window.GT_CATALOGO = [
   "fabricante": "Kennametal",
   "ref": "UCDE20000A5ASA KCPM15",
   "diametro": 20,
-  "preco": null,
+  "preco": 1398.0,
   "estoque": 1,
   "chips": [
    "Ø20 mm",
@@ -1620,7 +1620,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC200A38 - 2C20",
   "diametro": 20,
-  "preco": null,
+  "preco": 1398.0,
   "estoque": 2,
   "chips": [
    "Ø20 mm",
@@ -1660,7 +1660,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "B3 20-38C20-104 08 IC08",
   "diametro": 20,
-  "preco": null,
+  "preco": 1398.0,
   "estoque": 1,
   "chips": [
    "Ø20 mm",
@@ -1700,7 +1700,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECA200B38-2C20 IC08",
   "diametro": 20,
-  "preco": null,
+  "preco": 1398.0,
   "estoque": 1,
   "chips": [
    "Ø20 mm",
@@ -1740,7 +1740,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECC020B07-3C03 IC300",
   "diametro": 2,
-  "preco": null,
+  "preco": 195.0,
   "estoque": 1,
   "chips": [
    "Ø2 mm",
@@ -1780,7 +1780,7 @@ window.GT_CATALOGO = [
   "fabricante": "",
   "ref": "Ø1*Ø4*50-3F HRC45",
   "diametro": 1,
-  "preco": null,
+  "preco": 53.0,
   "estoque": 3,
   "chips": [
    "Ø1 mm",
@@ -1824,7 +1824,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E4L 04-10/14C06CF57 90",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -1864,7 +1864,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E4L 05-12/17C06CF57 90",
   "diametro": 5,
-  "preco": null,
+  "preco": 217.0,
   "estoque": 1,
   "chips": [
    "Ø5 mm",
@@ -1904,7 +1904,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "EC-E4L 06-14/20C06CF57 90",
   "diametro": 6,
-  "preco": null,
+  "preco": 223.0,
   "estoque": 1,
   "chips": [
    "Ø6 mm",
@@ -1944,7 +1944,7 @@ window.GT_CATALOGO = [
   "fabricante": "Carbimetal",
   "ref": "R0,5*Ø4*50-2F HRC45",
   "diametro": 1,
-  "preco": null,
+  "preco": 34.0,
   "estoque": 2,
   "chips": [
    "Ø1 mm",
@@ -1988,7 +1988,7 @@ window.GT_CATALOGO = [
   "fabricante": "Carbimetal",
   "ref": "R1,0*Ø4*50-2F HRC45",
   "diametro": 2,
-  "preco": null,
+  "preco": 34.0,
   "estoque": 1,
   "chips": [
    "Ø2 mm",
@@ -2032,7 +2032,7 @@ window.GT_CATALOGO = [
   "fabricante": "Carbimetal",
   "ref": "R1,5*Ø6*50-2F HRC45",
   "diametro": 3,
-  "preco": null,
+  "preco": 34.0,
   "estoque": 1,
   "chips": [
    "Ø3 mm",
@@ -2076,7 +2076,7 @@ window.GT_CATALOGO = [
   "fabricante": "Carbimetal",
   "ref": "R2*8*75-2F HRC45",
   "diametro": 4,
-  "preco": null,
+  "preco": 106.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -2120,7 +2120,7 @@ window.GT_CATALOGO = [
   "fabricante": "Carbimetal",
   "ref": "R4*16*75-2F HRC45",
   "diametro": 8,
-  "preco": null,
+  "preco": 92.0,
   "estoque": 1,
   "chips": [
    "Ø8 mm",
@@ -2164,7 +2164,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECF F-1.5/45-4C04 IC900",
   "diametro": 4,
-  "preco": null,
+  "preco": 211.0,
   "estoque": 1,
   "chips": [
    "Ø4 mm",
@@ -2208,7 +2208,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "",
   "diametro": 12,
-  "preco": null,
+  "preco": 576.0,
   "estoque": 1,
   "chips": [
    "Ø12 mm",
@@ -2252,7 +2252,7 @@ window.GT_CATALOGO = [
   "fabricante": "Iscar",
   "ref": "ECF D 5/45-4C12 IC900",
   "diametro": 12,
-  "preco": null,
+  "preco": 576.0,
   "estoque": 1,
   "chips": [
    "Ø12 mm",
@@ -2297,7 +2297,7 @@ window.GT_CATALOGO = [
   "descricao": "Suporte para torneamento externo SVJCR 2020K-11, haste quadrada 20 × 20 mm, para insertos VC.. tamanho 11.",
   "fabricante": "Iscar",
   "ref": "SVJCR 2020K-11",
-  "preco": null,
+  "preco": 323,
   "estoque": 1,
   "chips": [
    "20 × 20 mm",
